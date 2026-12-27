@@ -23,9 +23,6 @@ while True:
         print("\nAI : Goodbye! Have a great day.")
         break
 
-
-
-
     #send a question to the AI model
     response=client.chat.completions.create(
         model=os.getenv("MODEL"),
