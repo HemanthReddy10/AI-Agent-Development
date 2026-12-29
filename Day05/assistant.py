@@ -2,8 +2,7 @@ import os
 
 from dotenv import load_dotenv
 from openai import OpenAI
-from tool_manager import * 
-
+from tool_manager import *
 
 #Load configuration from the .env file
 load_dotenv()

@@ -1,7 +1,7 @@
 
 
 
-from tools import get_current_time,roll_dice,generate_password
+from tools import generate_password, get_current_time, roll_dice
 
 print(get_current_time())
 print(roll_dice())
