@@ -17,7 +17,13 @@ print("My AI Assistant")
 print("="*40)
 
 #Storing Context
-conversation=[]
+#Added system prompt for assigning a role to our assistant
+conversation=[
+    {
+        "role":"system",
+        "content":"You are a friendly AI teacher.Explain every concept in simple language along with real-life examples."
+    }
+]
 
 #Dynamic Input just like ChatGPT
 while True:
