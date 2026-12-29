@@ -36,14 +36,10 @@ jobs:
       - name: Compile Python files
         run: python -m compileall -q .
 
-      - name: Run automated tests
+      - name: Run Tests
         run: |
-          if find . \
-            -path './.git' -prune -o \
-            -path './.venv' -prune -o \
-            -type f \( -name 'test_*.py' -o -name '*_test.py' \) \
-            -print -quit | grep -q .; then
-            python -m pytest -q
+          if [ -d "tests" ] && find tests -type f \( -name 'test_*.py' -o -name '*_test.py' \) -print -quit | grep -q .; then
+            python -m pytest tests/ -q
           else
-            echo "::notice::No Python tests found; skipping pytest."
+            echo "::notice::No Python tests found in tests folder; skipping pytest."
           fi
