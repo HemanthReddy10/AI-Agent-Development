@@ -1,14 +1,9 @@
-from openai import OpenAI
-from dotenv import load_dotenv
 import os
 
+from dotenv import load_dotenv
+from openai import OpenAI
 from planner import choose_tool
-
-from tools import (
-    get_current_time,
-    roll_dice,
-    generate_password
-)
+from tools import generate_password, get_current_time, roll_dice
 
 # Load configuration
 load_dotenv()
