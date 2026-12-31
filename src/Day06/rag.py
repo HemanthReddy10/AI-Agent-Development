@@ -2,10 +2,10 @@ import os
 
 from dotenv import load_dotenv
 from openai import OpenAI
-from tool_manager import *
 from retriever import load_documents
-from test_embedding import create_embedding
 from similarity import cosine_similarity
+from test_embedding import create_embedding
+from tool_manager import *
 
 #Load configuration from the .env file
 load_dotenv()
