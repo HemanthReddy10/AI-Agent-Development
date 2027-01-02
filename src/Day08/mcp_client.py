@@ -1,5 +1,6 @@
 from fastmcp import Client
 
+
 async def connect():
     """
     Connect to the MCP Server
